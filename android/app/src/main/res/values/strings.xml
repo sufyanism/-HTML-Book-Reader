@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">html_viewer</string>
+
+    <string name="facebook_app_id">796922453360537</string>
+    <string name="facebook_client_token">4252aabb01658b8273870ff341d0aedb</string>
+    <string name="fb_login_protocol_scheme">fb796922453360537</string>
+
+</resources>
